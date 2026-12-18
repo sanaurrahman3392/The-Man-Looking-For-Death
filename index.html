@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Man Looking for Death — Free Download by Sana Ur Rahman</title>
+  <meta name="description" content="Read and download The Man Looking for Death by Sana Ur Rahman for free. Optional Easypaisa support: Sana Ur Rahman (03495310676)." />
+  <meta property="og:title" content="The Man Looking for Death — Sana Ur Rahman" />
+  <meta property="og:description" content="Download the complete book free in PDF. Optional Easypaisa donation: Sana Ur Rahman (03495310676)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./cover-front.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0f0f13;
+      --surface: #17171e;
+      --surface-2: #1f1f29;
+      --ink: #f4f0e8;
+      --muted: #a6a4ad;
+      --gold: #c9a25e;
+      --crimson: #b93838;
+      --border: rgba(244, 240, 232, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', system-ui, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    /* Top Donation Strip */
+    .donation-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(23, 23, 30, 0.96);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+    }
+    .badge-free {
+      background: rgba(201, 162, 94, 0.16);
+      color: var(--gold);
+      border: 1px solid rgba(201, 162, 94, 0.4);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.78rem;
+    }
+    .copy-btn {
+      background: var(--gold);
+      color: #0f0f13;
+      border: none;
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.82rem;
+    }
+    .btn-primary {
+      background: var(--crimson);
+      color: #fff;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--border);
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Header / Nav */
+    header {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 18px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; font-size: 0.92rem; color: var(--muted); }
+    nav a:hover { color: var(--ink); }
+
+    /* Container */
+    .container { max-width: 1120px; margin: 0 auto; padding: 36px 20px; }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: start;
+    }
+    @media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; line-height: 1.2; }
+    h1 { font-size: clamp(2.2rem, 4.5vw, 3.4rem); margin: 12px 0 14px; }
+    .lead { color: var(--muted); font-size: 1.05rem; margin-bottom: 22px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+
+    /* Front Page 3-Image Showcase (always visible on initial load) */
+    .media-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 18px;
+    }
+    @media (max-width: 640px) { .media-grid-3 { grid-template-columns: 1fr; } }
+    .media-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .media-card img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+    }
+    .media-caption {
+      padding: 10px 12px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Donation Box */
+    .donation-card {
+      background: var(--surface);
+      border: 1px solid rgba(201, 162, 94, 0.35);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .donation-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+    .donation-row:last-of-type { border-bottom: none; }
+
+    /* Sections */
+    .section { margin-top: 56px; }
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    @media (max-width: 820px) { .two-col { grid-template-columns: 1fr; } }
+    .author-box {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    @media (max-width: 680px) { .author-box { grid-template-columns: 1fr; } }
+    .author-box img {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    /* Excerpt Reader */
+    .excerpt-box {
+      background: var(--surface-2);
+      border-left: 3px solid var(--gold);
+      padding: 20px;
+      border-radius: 8px;
+      margin: 16px 0;
+      font-style: italic;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 64px;
+      border-top: 1px solid var(--border);
+      padding: 28px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 100;
+      background: var(--surface-2);
+      color: var(--ink);
+      border: 1px solid var(--gold);
+      padding: 14px 18px;
+      border-radius: 10px;
+      max-width: 360px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+      display: none;
+      font-size: 0.9rem;
+    }
+    .toast.show { display: block; }
+  </style>
+</head>
+<body>
+  <!-- Persistent Easypaisa Donation Bar -->
+  <div class="donation-bar" role="region" aria-label="Optional Easypaisa Donation">
+    <span class="badge-free">100% FREE TO READ &amp; DOWNLOAD</span>
+    <span>Support via <strong>Easypaisa</strong>: <strong>Sana Ur Rahman</strong> — <strong>03495310676</strong></span>
+    <button class="copy-btn" type="button" onclick="copyEasypaisa('top-bar')">Copy Number</button>
+    <a href="#donate" style="color: var(--gold); text-decoration: underline;">Donation Info</a>
+  </div>
+
+  <header>
+    <a class="brand" href="#top">The Man Looking for Death</a>
+    <nav>
+      <a href="#gallery">Cover &amp; Author</a>
+      <a href="#synopsis">Synopsis</a>
+      <a href="#download">Free PDF</a>
+      <a href="#author">Author</a>
+      <a href="#donate">Donate</a>
+    </nav>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div>
+        <span class="badge-free">FREE PDF EDITION • NO PAYWALL</span>
+        <h1>The Man Looking for Death</h1>
+        <p class="lead">
+          By <strong>Sana Ur Rahman</strong>. Read and download the complete book free—no lock, no payment required.
+          Whenever you click any button or link on this site, you will also see the optional Easypaisa donation details.
+        </p>
+        <div class="actions">
+          <a class="btn-primary" href="#download" onclick="notifyDonation('Free PDF Download')">Download Free PDF</a>
+          <button class="btn-secondary" type="button" onclick="cycleExcerpt(); notifyDonation('Read Excerpt')">Read Excerpt</button>
+          <a class="btn-secondary" href="#donate" onclick="notifyDonation('Donation Details')">Easypaisa Donate</a>
+        </div>
+
+        <div class="excerpt-box" id="excerpt-text">
+          “What if we never find peace after DEATH?”
+        </div>
+
+        <!-- All 3 Provided Images Visible Immediately on the Front Page -->
+        <div id="gallery" class="media-grid-3">
+          <div class="media-card" onclick="notifyDonation('Front Cover')">
+            <img src="./cover-front.png" alt="Front cover of The Man Looking for Death by Sana Ur Rahman" />
+            <div class="media-caption"><span>Front Cover</span><span>View</span></div>
+          </div>
+          <div class="media-card" onclick="notifyDonation('Back Cover')">
+            <img src="./cover-back.jpeg" alt="Back cover and synopsis of The Man Looking for Death" />
+            <div class="media-caption"><span>Back Cover</span><span>Synopsis</span></div>
+          </div>
+          <div class="media-card" onclick="notifyDonation('Author Portrait')">
+            <img src="./author.jpeg" alt="Author portrait of Sana Ur Rahman" />
+            <div class="media-caption"><span>Sana Ur Rahman</span><span>Author</span></div>
+          </div>
+        </div>
+      </div>
+
+      <aside id="donate" class="donation-card">
+        <span class="badge-free">OPTIONAL READER SUPPORT</span>
+        <h2 style="margin-top: 10px; font-size: 1.5rem;">Easypaisa Donation Details</h2>
+        <p style="color: var(--muted); margin: 8px 0 14px; font-size: 0.94rem;">
+          The book is completely free to read and download. If it resonates with you, you can optionally support the author:
+        </p>
+        <div class="donation-row"><span>Method</span><strong>Easypaisa</strong></div>
+        <div class="donation-row"><span>Account Title</span><strong>Sana Ur Rahman</strong></div>
+        <div class="donation-row"><span>Account Number</span><strong>03495310676</strong></div>
+        <div class="actions" style="margin-top: 16px; margin-bottom: 0;">
+          <button class="copy-btn" style="padding: 10px 16px;" type="button" onclick="copyEasypaisa('donation-card')">Copy 03495310676</button>
+          <a class="btn-secondary" href="#download" onclick="notifyDonation('Free PDF from Donate Box')">Still Free PDF</a>
+        </div>
+      </aside>
+    </section>
+
+    <section id="synopsis" class="section section-card">
+      <div class="two-col">
+        <div>
+          <h2 style="font-size: 1.8rem; margin-bottom: 12px;">Back Cover &amp; Synopsis</h2>
+          <p style="color: var(--muted); margin-bottom: 12px;">
+            This is the story of Zayan—and it is also your story. Growing up in a house filled with endless family fights and loud shouting, Zayan lost his peace early in life. Trapped by deep fear, anxiety, and painful panic attacks, he ran away to distant mountains and strange cities searching for freedom.
+          </p>
+          <p style="color: var(--muted);">
+            Along the way, he faced heartbreak, loneliness, and the harsh reality of survival, always wondering why pain follows us everywhere. Told through the raw, intimate voice of someone who has stared death in the face, this book is a journey through mental darkness, the wounds our loved ones leave behind, and the quiet courage it takes to keep breathing when everything falls apart.
+          </p>
+        </div>
+        <div>
+          <img src="./cover-back.jpeg" alt="Full back cover of The Man Looking for Death" style="border-radius: 12px; border: 1px solid var(--border);" onclick="notifyDonation('Back Cover Synopsis')" />
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="section section-card">
+      <h2 style="font-size: 1.8rem; margin-bottom: 10px;">Free PDF Download</h2>
+      <p style="color: var(--muted); margin-bottom: 18px;">
+        Direct free download for readers. Replace <code>BOOK_PDF_URL</code> in the script below with your hosted PDF link (or upload <code>book.pdf</code> to your GitHub repo and set <code>./book.pdf</code>).
+      </p>
+      <div class="actions" style="margin-bottom: 0;">
+        <button class="btn-primary" type="button" onclick="downloadBookPdf()">Download The Man Looking for Death (PDF)</button>
+        <button class="copy-btn" style="padding: 12px 16px;" type="button" onclick="copyEasypaisa('download-section')">Easypaisa: Sana Ur Rahman (03495310676)</button>
+      </div>
+    </section>
+
+    <section id="author" class="section section-card">
+      <div class="author-box">
+        <img src="./author.jpeg" alt="Sana Ur Rahman portrait" onclick="notifyDonation('Author Portrait')" />
+        <div>
+          <h2 style="font-size: 1.8rem; margin-bottom: 10px;">About the Author — Sana Ur Rahman</h2>
+          <p style="color: var(--muted);">
+            Sana Ur Rahman is a twenty-year-old Pashtun youth writer, thinker, and seeker of freedom and peace. Writing from his own deep experiences, he shares stories about inner struggles, family life, and finding hope in difficult times. He writes for anyone who has ever felt lost, lonely, or searching for peace.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>The Man Looking for Death</strong> by Sana Ur Rahman — Free to read &amp; download.</p>
+    <p style="margin-top: 6px;">Optional Easypaisa Donation: <strong>Sana Ur Rahman</strong> • <strong>03495310676</strong></p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // Set this to your hosted PDF URL or './book.pdf' once uploaded to GitHub
+    const BOOK_PDF_URL = "./book.pdf";
+    const EASYPAISA_NAME = "Sana Ur Rahman";
+    const EASYPAISA_NUMBER = "03495310676";
+
+    const excerpts = [
+      "“What if we never find peace after DEATH?”",
+      "“Running to distant mountains does not outrun the noise inside—until you learn how to breathe through it.”",
+      "“Even when everything falls apart, quiet courage is still a form of staying.”"
+    ];
+    let excerptIdx = 0;
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.innerHTML = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 5500);
+    }
+
+    function notifyDonation(source) {
+      showToast(
+        `<strong>${source}</strong> — Book is 100% free.<br/>Optional Easypaisa: <strong>${EASYPAISA_NAME}</strong> (<strong>${EASYPAISA_NUMBER}</strong>)`
+      );
+    }
+
+    function copyEasypaisa(source) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(EASYPAISA_NUMBER).catch(() => {});
+      }
+      showToast(
+        `Copied <strong>${EASYPAISA_NUMBER}</strong> (${EASYPAISA_NAME} — Easypaisa) from <em>${source}</em>. Book stays free.`
+      );
+    }
+
+    function cycleExcerpt() {
+      excerptIdx = (excerptIdx + 1) % excerpts.length;
+      document.getElementById("excerpt-text").textContent = excerpts[excerptIdx];
+    }
+
+    function downloadBookPdf() {
+      notifyDonation("Free PDF Download");
+      const a = document.createElement("a");
+      a.href = BOOK_PDF_URL;
+      a.download = "The-Man-Looking-for-Death-Sana-Ur-Rahman.pdf";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    }
+
+    // Surface Easypaisa donation details on any click across the page without blocking navigation/downloads
+    document.addEventListener("click", (e) => {
+      const target = e.target.closest("a, button, .media-card");
+      if (!target) return;
+      if (target.dataset.noToast) return;
+      notifyDonation(target.textContent.trim().slice(0, 36) || "Page Action");
+    }, true);
+  </script>
+</body>
+</html>
